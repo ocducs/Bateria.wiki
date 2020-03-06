@@ -1,11 +1,18 @@
 Welcome to the Bateria wiki!
 
 **Colaboradores**
-**Yovani Zuñiga**
-![Yovani Zuniga](http://imgfz.com/i/pbX0yvP.jpeg | width=100)
-
-**Jose Senior Dev**
-![Jose Senior Dev](http://imgfz.com/i/opu6Ov5.jpeg | width=100)
-
-**Fran Senior Dev**
-![Fran Senior Dev](http://imgfz.com/i/QoFgdy0.jpeg | width=100)
+<div align=center>
+<b>Yovani Zuñiga</b>
+<br>
+<img src="http://imgfz.com/i/pbX0yvP.jpeg" height="30%" width="30%" >
+<br>
+<br>
+<b>Jose Senior Dev</b>
+<br>
+<img src="http://imgfz.com/i/opu6Ov5.jpeg" height="30%" width="30%" >
+<br>
+<br>
+<b>Fran Senior Dev</b>
+<br>
+<img src="http://imgfz.com/i/QoFgdy0.jpeg" height="30%" width="30%" >
+</div>
